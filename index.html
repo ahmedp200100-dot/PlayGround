@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>Blox Seas</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="hud">
+    <div class="brand"><span class="mark">B</span><div><b>BLOX SEAS</b><small>ADVENTURE</small></div></div>
+    <div class="stats">
+      <div class="pill level">LV. <b id="level">1</b></div>
+      <div class="pill"><span class="coin">●</span><b id="coins">0</b></div>
+      <div class="bar hp"><i></i><span id="hpText">100 / 100</span></div>
+    </div>
+  </div>
+
+  <div id="quest">
+    <small>QUEST</small>
+    <b id="questTitle">Slime Hunter</b>
+    <span id="questText">Defeat 3 Slimes</span>
+  </div>
+
+  <div id="toast"></div>
+  <div id="killFeed"></div>
+
+  <div id="joystick"><div id="stick"></div></div>
+  <div id="actions">
+    <button id="dashBtn" class="action small"><span>➤</span><small>DASH</small></button>
+    <button id="skill1" class="action"><span>Z</span><small>SPARK</small></button>
+    <button id="skill2" class="action"><span>X</span><small>WAVE</small></button>
+  </div>
+
+  <div id="startScreen">
+    <div class="sea-glow"></div>
+    <div class="title"><small>WELCOME TO</small><h1>BLOX <em>SEAS</em></h1></div>
+    <button id="playBtn">PLAY NOW <span>▶</span></button>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
